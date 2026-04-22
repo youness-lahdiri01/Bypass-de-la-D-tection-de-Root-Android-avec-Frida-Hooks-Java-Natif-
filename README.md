@@ -90,9 +90,9 @@ raise(SIGABRT)
 
  arrêt immédiat du processus.
 
-# 📸 Résultat du Bypass avec Frida
+# Résultat du Bypass avec Frida
 
-## 🔧 Exécution du script
+## Exécution du script
 
 ```bash
 frida -U -f owasp.mstg.uncrackable2 -l bypass_native.js
@@ -100,7 +100,7 @@ frida -U -f owasp.mstg.uncrackable2 -l bypass_native.js
 
 ---
 
-## 🖼️ Capture d’écran
+##  Capture d’écran
 
 <img width="1919" height="1029" alt="Screenshot 2026-04-22 144941" src="https://github.com/user-attachments/assets/12fa9516-c212-4922-8eef-a3cbc39f2fb0" />
 
