@@ -102,7 +102,7 @@ frida -U -f owasp.mstg.uncrackable2 -l bypass_native.js
 
 ##  Capture d’écran
 
-<img width="1919" height="1029" alt="Screenshot 2026-04-22 144941" src="https://github.com/user-attachments/assets/12fa9516-c212-4922-8eef-a3cbc39f2fb0" />
+<img width="1918" height="999" alt="Screenshot 2026-04-26 185110" src="https://github.com/user-attachments/assets/4d709ac9-a108-461e-813f-e209a22acdf2" />
 
 ---
 
